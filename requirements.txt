@@ -6,3 +6,16 @@ opencv-python
 plyfile
 huggingface_hub
 safetensors
+
+# Training dependencies
+accelerate
+hydra-core
+omegaconf
+easydict
+transformers
+tensorboard
+h5py
+colorlog
+tqdm
+scipy
+einops
